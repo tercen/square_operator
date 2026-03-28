@@ -1,0 +1,7 @@
+{
+  "language": "python",
+  "name": "square_operator",
+  "org": "tercen",
+  "runtime": "local/rt-scipy:v1",
+  "version": "v0.1.0"
+}
